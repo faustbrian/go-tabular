@@ -52,12 +52,15 @@ func TestDelimitedReaderStreamsFixtureWithNormalizedHeader(t *testing.T) {
 		t.Fatalf("rows = %#v, want %#v", rows, want)
 	}
 
+	if len(header) == 0 {
+		t.Fatal("Header() returned no columns")
+	}
 	header[0] = "changed"
 	headerAgain, err := reader.Header()
 	if err != nil {
 		t.Fatalf("second Header() error = %v", err)
 	}
-	if headerAgain[0] != "name" {
+	if len(headerAgain) == 0 || headerAgain[0] != "name" {
 		t.Fatal("Header() returned mutable internal state")
 	}
 }

@@ -471,7 +471,7 @@ func BenchmarkXLSXReader(b *testing.B) {
 	}
 }
 
-func makeErrorXLSX(t testingTB) []byte {
+func makeErrorXLSX(t testing.TB) []byte {
 	t.Helper()
 	files := map[string]string{
 		"[Content_Types].xml": `<?xml version="1.0" encoding="UTF-8"?>
@@ -515,7 +515,7 @@ func makeErrorXLSX(t testingTB) []byte {
 	return buffer.Bytes()
 }
 
-func makeMultiSheetXLSX(t testingTB) []byte {
+func makeMultiSheetXLSX(t testing.TB) []byte {
 	t.Helper()
 
 	workbook := excelize.NewFile()
@@ -532,7 +532,7 @@ func makeMultiSheetXLSX(t testingTB) []byte {
 	return output.Bytes()
 }
 
-func renameZIPEntry(t testingTB, data []byte, oldName, newName string) []byte {
+func renameZIPEntry(t testing.TB, data []byte, oldName, newName string) []byte {
 	t.Helper()
 
 	reader, err := zip.NewReader(bytes.NewReader(data), int64(len(data)))
@@ -565,7 +565,7 @@ func renameZIPEntry(t testingTB, data []byte, oldName, newName string) []byte {
 		}
 	}
 	if !found {
-		t.Fatal(fmt.Sprintf("ZIP entry %q not found", oldName))
+		t.Fatalf("ZIP entry %q not found", oldName)
 	}
 	if err = writer.Close(); err != nil {
 		t.Fatal(err)
@@ -574,7 +574,7 @@ func renameZIPEntry(t testingTB, data []byte, oldName, newName string) []byte {
 	return output.Bytes()
 }
 
-func addZIPEntry(t testingTB, data []byte, name, contents string) []byte {
+func addZIPEntry(t testing.TB, data []byte, name, contents string) []byte {
 	t.Helper()
 
 	reader, err := zip.NewReader(bytes.NewReader(data), int64(len(data)))

@@ -483,7 +483,7 @@ func TestDirectoryParserAndRootLookupBoundaries(t *testing.T) {
 		t.Fatal("findRoot accepted non-root entry")
 	}
 	directories, err = parseDirectories(entries, 4)
-	if err != nil || directories[0].size != (uint64(1)<<32|7) {
+	if err != nil || len(directories) == 0 || directories[0].size != (uint64(1)<<32|7) {
 		t.Fatalf("v4 directory size = %#v, %v", directories, err)
 	}
 

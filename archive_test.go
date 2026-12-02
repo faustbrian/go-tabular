@@ -398,12 +398,7 @@ func BenchmarkZIPExtract(b *testing.B) {
 	}
 }
 
-type testingTB interface {
-	Helper()
-	Fatal(args ...any)
-}
-
-func makeZIP(t testingTB, files map[string]string) []byte {
+func makeZIP(t testing.TB, files map[string]string) []byte {
 	t.Helper()
 	names := make([]string, 0, len(files))
 	for name := range files {
@@ -426,7 +421,7 @@ func makeZIP(t testingTB, files map[string]string) []byte {
 	return buffer.Bytes()
 }
 
-func makeZIPEntries(t testingTB, names []string) []byte {
+func makeZIPEntries(t testing.TB, names []string) []byte {
 	t.Helper()
 	var buffer bytes.Buffer
 	writer := zip.NewWriter(&buffer)
@@ -447,7 +442,7 @@ func makeZIPEntries(t testingTB, names []string) []byte {
 	return buffer.Bytes()
 }
 
-func makeSymlinkZIP(t testingTB) []byte {
+func makeSymlinkZIP(t testing.TB) []byte {
 	t.Helper()
 
 	var buffer bytes.Buffer

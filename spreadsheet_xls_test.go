@@ -55,9 +55,12 @@ func TestXLSReaderIngestsRealWorkbookFixture(t *testing.T) {
 		t.Fatalf("last row = %#v, want %#v", rows[10], want)
 	}
 
+	if len(header) == 0 {
+		t.Fatal("Header() returned no columns")
+	}
 	header[0] = "changed"
 	headerAgain, err := reader.Header()
-	if err != nil || headerAgain[0] != "code" {
+	if err != nil || len(headerAgain) == 0 || headerAgain[0] != "code" {
 		t.Fatalf("second Header() = %#v, %v", headerAgain, err)
 	}
 }

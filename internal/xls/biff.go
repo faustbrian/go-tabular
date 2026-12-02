@@ -354,7 +354,7 @@ func parseAdmittedSheet(data []byte, offset int, shared []string, preservePresen
 	for rowIndex := range result {
 		result[rowIndex] = make([]Cell, widths[rowIndex])
 		if preservePresence {
-			presence[rowIndex] = make([]bool, widths[rowIndex])
+			presence[rowIndex] = make([]bool, widths[rowIndex]) //nolint:nilaway // presence is allocated above under the same preservePresence condition.
 		}
 		for column, cell := range rows[rowIndex] {
 			result[rowIndex][column] = cell
