@@ -276,7 +276,7 @@ func (reader *DelimitedReader) readPositioned() *pendingRecord {
 		next.start, _ = reader.reader.FieldPos(0)
 		last := len(record) - 1
 		next.end, _ = reader.reader.FieldPos(last)
-		next.end += strings.Count(record[last], "\n")
+		next.end += strings.Count(record[last], "\n") //nolint:nilaway // encoding/csv returns at least one field whenever Read's error is nil or ErrFieldCount.
 	case errors.Is(err, io.EOF):
 		next.start = reader.source.lines() + 1
 		next.end = next.start - 1

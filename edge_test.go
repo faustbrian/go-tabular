@@ -659,7 +659,7 @@ func (source *stubSpreadsheetSource) Read() (spreadsheetSourceRow, error) {
 func (source *stubSpreadsheetSource) Close() error { return source.closeErr }
 
 func rewriteZIPEntry(
-	t testingTB,
+	t testing.TB,
 	data []byte,
 	target string,
 	replacement string,
@@ -673,7 +673,7 @@ func rewriteZIPEntry(
 	})
 }
 
-func removeZIPEntry(t testingTB, data []byte, target string) []byte {
+func removeZIPEntry(t testing.TB, data []byte, target string) []byte {
 	t.Helper()
 	return transformZIP(t, data, func(name string, contents []byte) ([]byte, bool) {
 		return contents, name != target
@@ -681,7 +681,7 @@ func removeZIPEntry(t testingTB, data []byte, target string) []byte {
 }
 
 func transformZIP(
-	t testingTB,
+	t testing.TB,
 	data []byte,
 	transform func(string, []byte) ([]byte, bool),
 ) []byte {
