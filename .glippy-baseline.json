@@ -1,0 +1,187 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2c4d591d969854a1f190686660d44bf449914f5201d6c2b5c3ada8a43e9fa1dc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "5bb98bfb41bc136e8d85ef143b3ca8f836dcee65cfaf99fc44badebf42bf0889",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7760fd55c5d7ec17cc7c420e2412cd69a7e04f855163e7010bcb7da3b9aeddcc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "835f6b930913743d9f8f41e3527a19595e51c062108f45944bb43b6a90831d54",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "8a935b53b7526d0fc59971aa9cdbf76c3e345ef39411a15fec00125fec6639df",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9a46d1652945ef748edbde3a0d52c39d87c91b1a254ee4f03e12586c6a75fb7a",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "edge_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "bb36c629f9a8f9d109dbb1147263ec53f313744292fe58e54a0382d7f62020c0",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/xls/admission_contract_test.go",
+      "message_key": "nil-method-call",
+      "source_fingerprint": "bde6fb530904e29503f7f13c994786fa5c6e45cb9c5a7110c2497f9f2ce6a5bb",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/xls/mutation_boundaries_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "695c56d095d96d7538cada8e1aa7d6a893a1aa1eac84b6546dd7a03175831e91",
+      "count": 1
+    },
+    {
+      "rule_id": "nil-flow",
+      "path": "internal/xls/mutation_boundaries_test.go",
+      "message_key": "nil-field-access",
+      "source_fingerprint": "a655e539c49792aeee377c6f1f6aee60b286221e6302b6b8fc1872babfa89ccd",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "157a7fb10012567632371ef1d4474e9ff8107fa765e0bb54669effbf9630462c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1d10ea84ec8fd722582c85187a8cdcd8f9fdb0ca8a30a06bb7e2587f8ada29e0",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "1d28c3801297aefd6b74d44da36e597af7bad7e32f7af9a0a859402a8b8ec820",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2dd6877d0cb267bfdf3b2834948720bedda9a8aa2db9cf29aa3fdb562e75cfbc",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "50dccc394dc603f5915444131457420149988e231d070e15cb563027d88e360a",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "7c89667cd84e9cbafb9fa2e85d96f9561da544c88ba9b893888dd60a1f96021d",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "9cada2b967545e0431095b9fb461bc3b0f221e86e09d5bcca87eafc31d49338b",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "bca843e48d9c6665eabb8eed3a044448b3481ed23064760562b7d22596c48a56",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "e2d22f505b284da1283689dea889e02d4a9b1a64ae0d996925b4ed02c261c21f",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "mutation_boundaries_internal_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f804e2946960c64dc9c7542ccd2fec1994f317a3a2d50a40ae93ce05059bc1d1",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "spreadsheet_xls_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "f87ba210f8e44a6ba10f77a7f91bbd55b293e9d7b8a8cf38c308de49fe1ac92e",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "spreadsheet_xlsx_presence_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "2024d68b2a194ad88eda4ccef1ea09b5c1ab70385c5b756808e26d18447f4d6c",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "spreadsheet_xlsx_presence_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "912f8c5b18f56381801c03c0ac13622d825424bbe2faa29002c6ceef095b8612",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "spreadsheet_xlsx_presence_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "c3833ccfc1733dd6763a71f16880d2a787113235268ef17020b94a63e28c0035",
+      "count": 1
+    },
+    {
+      "rule_id": "resource-not-closed",
+      "path": "spreadsheet_xlsx_presence_test.go",
+      "message_key": "resource-not-closed",
+      "source_fingerprint": "ede5b42ce8ca7a259d1b9d95f86c95b43d2b3dad1d832e190ebf609554dbfd0d",
+      "count": 1
+    },
+    {
+      "rule_id": "defer-in-loop",
+      "path": "xlsx_graph_admission_test.go",
+      "message_key": "defer-in-loop",
+      "source_fingerprint": "b656bb79f2483cf3e18f2abff616424a813a25711e037fef0d7d6e7731475bd2",
+      "count": 1
+    }
+  ]
+}
