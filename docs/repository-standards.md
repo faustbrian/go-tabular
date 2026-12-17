@@ -32,19 +32,16 @@ concepts.
 
 ## Mandatory Automation
 
-This repository uses one pinned reusable CI workflow for pull requests, main,
-scheduled verification, and manually dispatched release rehearsal. It does not
-currently automate tag or release publication. The producer uses Go 1.27.2;
-the supported module minimum remains Go 1.27.0. The shared gate includes
-dependency and reachable vulnerability checks.
+This repository's CI workflow runs on pull requests, main and a weekly
+schedule. It does not currently automate tag or release publication. The
+producer uses the Go version in `.go-version`; the supported module minimum
+remains Go 1.27.0. CI includes dependency review and reachable vulnerability
+checks.
 
-The public Make interface includes bounded `check` and `ci`, explicit
-`check-full`, `cohesion`, `docs`, `inventory`, `repository-check`, offline
-`specification-check`, online `specification-check-online`, and `workflows`.
-The pinned public `golib` tool owns verification. Ordinary checks run
-deterministic tests and fuzz seeds plus changed-target smoke; full race, coverage,
-fuzz, mutation, interoperability and benchmark campaigns retain their scheduled
-and release boundaries. See [contributor verification](../CONTRIBUTING.md#verification).
+`scripts/check.sh` runs vet, race-enabled tests, glippy, govulncheck and gosec
+with tools pinned in `tools/go.mod`; `make docs` runs the documentation check.
+CI also runs a fuzz smoke for each fuzz target, gitleaks and an API
+compatibility check. See [contributor verification](../CONTRIBUTING.md#verification).
 
 The package family shares the `GO-SAFETY-1` baseline. It forbids `unsafe`,
 cgo, and `go:linkname` in production code and standardizes ownership,
