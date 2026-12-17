@@ -7,6 +7,16 @@ and releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Changed
+
+- Run CI with this repository's own `scripts/check.sh` and standard tools
+  pinned in `tools/go.mod`: `go vet`, race-enabled tests, glippy, govulncheck,
+  gosec, gitleaks and apidiff, plus the documentation check and a fuzz smoke.
+  The repository no longer depends on go-library-tools; `.golib.yaml`,
+  `modules.json`, `packages.json`, the golib Makefile targets, the root
+  release qualification job, the cspell setup, the API text baselines and the
+  `.verification` evidence are removed.
+
 ### Documentation
 
 - Adopt MS-CFB 13.0 (2026-10-26) as the pinned compound-file authority for

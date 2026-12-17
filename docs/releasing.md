@@ -16,17 +16,18 @@ dependencies change.
 
 The repository does not currently provide a release command or a tag-triggered
 release workflow. Release publication is a maintainer-owned manual operation;
-do not infer automation from the reusable CI workflow.
+do not infer automation from the CI workflow.
 
 ## Verification
 
 ```sh
-make check-full
+scripts/check.sh
 ```
 
-The release is blocked unless format checks, race tests, meaningful 100%
-coverage, parser fuzz smoke, benchmarks, documentation links, lint, and
-vulnerability scanning pass.
+The release is blocked unless CI is green on the release revision: vet, race
+tests, glippy, govulncheck, gosec, the documentation check, parser fuzz smoke,
+secret scanning and the API compatibility check. Run the benchmarks and
+confirm meaningful 100% coverage before tagging.
 
 ## Tagging
 

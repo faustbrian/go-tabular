@@ -2,8 +2,6 @@
 
 [![CI](https://github.com/faustbrian/go-tabular/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/faustbrian/go-tabular/actions/workflows/ci.yml)
 [![CodeQL](https://img.shields.io/badge/CodeQL-required-blue)](https://github.com/faustbrian/go-tabular/actions/workflows/ci.yml)
-[![Coverage](https://img.shields.io/badge/coverage-risk_selected-blue)](CONTRIBUTING.md#verification)
-[![Mutation](https://img.shields.io/badge/mutation-optional_local%2Fselected_scheduled-blue)](CONTRIBUTING.md#verification)
 [![Documentation](https://img.shields.io/badge/docs-checked_in_CI-blue)](docs/)
 [![Go Reference](https://pkg.go.dev/badge/github.com/faustbrian/go-tabular/v2.svg)](https://pkg.go.dev/github.com/faustbrian/go-tabular/v2)
 [![Release](https://img.shields.io/github/v/release/faustbrian/go-tabular?sort=semver)](https://github.com/faustbrian/go-tabular/releases)
@@ -109,10 +107,6 @@ for format detection, schema inference, value conversion, export, persistence,
 or workflow orchestration. There are no public subpackages, adapters, companion
 modules, or testing helpers in this repository.
 
-For ecosystem-wide selection and ownership guidance, see the versioned
-[Golib ecosystem index](https://github.com/faustbrian/go-library-tools/tree/v1.4.0/docs/ecosystem)
-and its [Integration and data movement family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
-
 Release history is maintained in [CHANGELOG.md](CHANGELOG.md).
 Specification-backed behavior and delegated parser boundaries are recorded in
 the [specification decision register](docs/specification-decisions.md).
@@ -122,11 +116,10 @@ Operational and compatibility details are in [troubleshooting](docs/troubleshoot
 
 ## Development
 
-Use standalone `go test ./...` for deterministic tests and fuzz seeds.
-`make check` and `make ci` select bounded local verification with the pinned
-public verifier; `make check-full` retains explicit full assurance. See
-[contributor verification](CONTRIBUTING.md#verification) for focused fuzzing,
-optional local mutation and release boundaries.
+Use standalone `go test ./...` for deterministic tests and fuzz seeds. Run
+`scripts/check.sh` for the same checks CI runs. See
+[contributor verification](CONTRIBUTING.md#verification) for focused fuzzing
+and release boundaries.
 
 ## Contributing
 
@@ -149,8 +142,3 @@ provenance and third-party attribution are recorded in [NOTICE](NOTICE) and
 ## Documentation navigation
 
 [Complete documentation map](docs/README.md#complete-documentation-map) · [Current source package map](docs/package-map.md)
-
-Use the [versioned ecosystem entry](https://github.com/faustbrian/go-library-tools/tree/v1.4.0/docs/ecosystem) for package
-selection. The [frozen compatibility cohort](https://github.com/faustbrian/go-library-tools/blob/v1.8.4/docs/ecosystem/compatibility-sets.md)
-is separate from current package releases and unpublished source changes.
-Adopting them does not silently update that cohort.

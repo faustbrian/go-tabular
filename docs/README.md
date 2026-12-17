@@ -1,6 +1,6 @@
 # Documentation
 
-[Repository entry](../README.md) · [Versioned ecosystem](https://github.com/faustbrian/go-library-tools/tree/v1.4.0/docs/ecosystem)
+[Repository entry](../README.md)
 
 Use this index to select a tabular format and define safe ingest limits.
 
@@ -32,19 +32,12 @@ Use this index to select a tabular format and define safe ingest limits.
 
 ## Maintainers
 
-- [Source documentation audit](source-documentation-audit.md)
-
 - [Repository standards](repository-standards.md)
 - [Contributing](../CONTRIBUTING.md)
 - [Release history](../CHANGELOG.md)
 - [License](../LICENSE)
 - [Support](../SUPPORT.md)
 - [Security reporting](../SECURITY.md)
-
-For ecosystem navigation, use the versioned
-[Golib ecosystem index](https://github.com/faustbrian/go-library-tools/tree/v1.4.0/docs/ecosystem)
-and the
-[Integration and data movement family](https://github.com/faustbrian/go-library-tools/blob/v1.4.0/docs/ecosystem/design-language.md#package-families-and-selection).
 
 ## Complete documentation map
 
@@ -65,7 +58,6 @@ and the
 - [Releasing](releasing.md) — `docs/releasing.md`
 - [Repository Standards](repository-standards.md) — `docs/repository-standards.md`
 - [Security](security.md) — `docs/security.md`
-- [Source documentation audit](source-documentation-audit.md) — `docs/source-documentation-audit.md`
 - [Specification decisions](specification-decisions.md) — `docs/specification-decisions.md`
 - [Tabular security threat model](threat-model.md) — `docs/threat-model.md`
 - [Troubleshooting](troubleshooting.md) — `docs/troubleshooting.md`
